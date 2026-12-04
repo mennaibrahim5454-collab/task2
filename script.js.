@@ -1,0 +1,27 @@
+// Welcome message
+window.addEventListener("load", function () {
+    console.log("Welcome to my website!");
+});
+
+// Create interactive buttons
+const section = document.createElement("section");
+
+section.innerHTML = `
+    <h2>Interactive Features</h2>
+    <button id="changeColor">Change Background</button>
+    <button id="showDate">Show Date</button>
+    <p id="date"></p>
+`;
+
+document.body.prepend(section);
+
+// Change background color
+document.getElementById("changeColor").onclick = function () {
+    document.body.style.backgroundColor = "#dceeff";
+};
+
+// Show current date
+document.getElementById("showDate").onclick = function () {
+    document.getElementById("date").textContent =
+        new Date().toLocaleDateString();
+};
